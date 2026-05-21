@@ -1,0 +1,6 @@
+{
+  "name": "Battery Settings Optimizer",
+  "description": "An interactive dashboard to monitor, customize, and reset power and battery settings to default values for maximum energy efficiency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
